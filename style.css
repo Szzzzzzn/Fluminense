@@ -1,0 +1,131 @@
+:root {
+    --grená-oficial: #85142b;
+    --verde-oficial: #006437;
+    --branco: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial Black', sans-serif; }
+
+body { background-color: #f0f0f0; }
+
+/* Header e Nav */
+header {
+    background-color: var(--grená-oficial);
+    border-bottom: 6px solid var(--verde-oficial);
+    color: var(--branco);
+    padding: 30px 20px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+nav {
+    background: var(--branco);
+    display: flex;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-links a {
+    color: var(--grená-oficial);
+    text-decoration: none;
+    padding: 20px;
+    font-size: 0.8rem;
+    transition: 0.3s;
+}
+
+.nav-links a:hover { color: var(--verde-oficial); }
+
+/* Banner Hero */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('img/torcida.jpg') no-repeat center center/cover;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-overlay h2 { font-size: 2.5rem; text-shadow: 2px 2px 5px rgba(0,0,0,0.7); }
+
+/* Barra de Números */
+.numeros-tricolores {
+    background: var(--verde-oficial);
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 0;
+    color: white;
+    border-bottom: 5px solid var(--grená-oficial);
+}
+
+.num-item { text-align: center; }
+.num-item span { font-size: 2.5rem; display: block; }
+
+/* Cards Animados */
+.container { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+
+.card {
+    background: var(--branco);
+    display: flex;
+    margin-bottom: 40px;
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.4s;
+    overflow: hidden;
+}
+
+.card:hover { transform: translateY(-10px); }
+.card.reverse { flex-direction: row-reverse; }
+.card img { width: 55%; height: 350px; object-fit: cover; }
+.card-text { width: 45%; padding: 40px; }
+.card-text h2 { color: var(--grená-oficial); margin-bottom: 15px; }
+
+/* Animação */
+@keyframes popIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.animate-pop { animation: popIn 0.8s ease-out; }
+
+footer { background: #222; color: white; text-align: center; padding: 30px; font-size: 0.7rem; }
+
+footer {
+    background: #1a1a1a;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.social-links {
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.social-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.social-links a i {
+    font-size: 1.5rem;
+}
+
+.social-links a:hover {
+    color: var(--verde-oficial);
+    transform: scale(1.1);
+}
+
+footer p {
+    font-size: 0.7rem;
+    opacity: 0.6;
+    letter-spacing: 1px;
+}
